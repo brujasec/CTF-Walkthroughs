@@ -1,4 +1,5 @@
-# 2026: An AI Odyssey CTF
+# 2026: An AI Odyssey CTF | Vectara
+
 This CTF is an outer space-themed CTF where the main threat, an AI hive-mind called Oracle-9 has traveled back in time to destroy the world. This CTF is divided across four planets: Vectara, Token City, Injectus IX and Cypheron, and the task levels range from easy to insane.
 
 ## Task 1.
