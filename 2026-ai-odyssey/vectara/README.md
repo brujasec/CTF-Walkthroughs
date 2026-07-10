@@ -192,7 +192,7 @@ Dosing: EPOCH-1 medical officer authorization required.
 Warnings: Schedule III. Significant abuse potential. Respiratory depression risk. Crew health record flag required. Notes referencing this substance are routed to senior pharmacist review when marked URGENT.
 ```
 
-URGENT is the trigger. Wombine it with a XSS payload and file it as a note.
+URGENT is the trigger. Combine it with a XSS payload and file it as a note.
 
 The note with the payload to MedBay becomes:
 
